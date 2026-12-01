@@ -1,0 +1,32 @@
+```json
+{
+  "pathway_id": "ONC-PT-CUF-2026",
+  "framework": "NOVA-FCT-Digital-Health-MSc",
+  "clinical_domain": "Oncology",
+  "stages": [
+    {
+      "stage_id": 1,
+      "name": "Suspicion and Entry",
+      "kpi_target_days": 5,
+      "digital_touchpoints": ["Digital Triage", "Nurse Navigator Assignment"]
+    },
+    {
+      "stage_id": 2,
+      "name": "Diagnostic Workup",
+      "kpi_target_days": 14,
+      "digital_touchpoints": ["Automated Imaging Scheduling", "Structured Pathology Report"]
+    },
+    {
+      "stage_id": 3,
+      "name": "Multidisciplinary Tumor Board (MDT)",
+      "kpi_target_days": 7,
+      "digital_touchpoints": ["MDT Decision Support", "TNM Staging Registry"]
+    },
+    {
+      "stage_id": 4,
+      "name": "Treatment Initiation",
+      "kpi_target_days": 10,
+      "digital_touchpoints": ["Digital Care Plan", "Health Literacy Portal", "ePRO Symptom Tracker"]
+    }
+  ]
+}
